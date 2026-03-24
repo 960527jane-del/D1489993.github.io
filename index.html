@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>神秘星空運勢占卜</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✨ 神秘星空運勢占卜 ✨</h1>
+            <p>閉上雙眼，在心中默念你的問題，點擊神諭之球開始占卜。</p>
+        </header>
+
+        <main>
+            <div id="divination-area" class="active">
+                <div class="crystal-ball" id="crystal-ball">
+                    <div class="glow"></div>
+                    <span class="emoji">🔮</span>
+                </div>
+                <button id="draw-btn" class="btn primary-btn">抽取今日運勢</button>
+            </div>
+
+            <div id="result-area">
+                <div class="result-card">
+                    <h2 id="result-title">大吉</h2>
+                    <div class="result-content">
+                        <div class="aspect">
+                            <h3>💼 工作</h3>
+                            <p id="result-work">工作說明</p>
+                        </div>
+                        <div class="aspect">
+                            <h3>📚 學業</h3>
+                            <p id="result-study">學業說明</p>
+                        </div>
+                        <div class="aspect">
+                            <h3>❤️ 愛情</h3>
+                            <p id="result-love">愛情說明</p>
+                        </div>
+                        <div class="aspect">
+                            <h3>💰 金錢</h3>
+                            <p id="result-money">金錢說明</p>
+                        </div>
+                    </div>
+                    <div class="quote" id="result-quote">
+                        "結語"
+                    </div>
+                </div>
+                <button id="retry-btn" class="btn secondary-btn">再占卜一次</button>
+            </div>
+        </main>
+    </div>
+    
+    <!-- Canvas for simple starry background -->
+    <canvas id="starfield"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
